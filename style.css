@@ -1,0 +1,83 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fef6ff; /* pastel lavender */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    width: 420px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #a084dc; /* pastel purple */
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ffd6e8; /* pastel pink */
+}
+
+button {
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #b5ead7; /* pastel mint */
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #c7ceea; /* pastel blue */
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: #fff0f5; /* soft pastel pink */
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-buttons button {
+    margin-left: 5px;
+    background: #ffd6e8;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-info {
+    font-size: 12px;
+    color: #777;
+}
